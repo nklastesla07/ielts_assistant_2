@@ -1,0 +1,74 @@
+{
+  "admins": [
+    {
+      "id": "admin-1",
+      "email": "vanhpham8117@gmail.com",
+      "password": "Nikolatesla2007#",
+      "name": "Admin"
+    }
+  ],
+  "students": [],
+  "submissions": [],
+  "bandTable": [
+    {
+      "min": 39,
+      "max": 40,
+      "band": 9.0
+    },
+    {
+      "min": 37,
+      "max": 38,
+      "band": 8.5
+    },
+    {
+      "min": 35,
+      "max": 36,
+      "band": 8.0
+    },
+    {
+      "min": 32,
+      "max": 34,
+      "band": 7.5
+    },
+    {
+      "min": 30,
+      "max": 31,
+      "band": 7.0
+    },
+    {
+      "min": 26,
+      "max": 29,
+      "band": 6.5
+    },
+    {
+      "min": 23,
+      "max": 25,
+      "band": 6.0
+    },
+    {
+      "min": 18,
+      "max": 22,
+      "band": 5.5
+    },
+    {
+      "min": 16,
+      "max": 17,
+      "band": 5.0
+    },
+    {
+      "min": 13,
+      "max": 15,
+      "band": 4.5
+    },
+    {
+      "min": 10,
+      "max": 12,
+      "band": 4.0
+    },
+    {
+      "min": 0,
+      "max": 9,
+      "band": 3.5
+    }
+  ]
+}
